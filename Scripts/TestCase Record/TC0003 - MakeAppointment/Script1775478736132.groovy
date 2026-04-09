@@ -25,7 +25,7 @@ WebUI.click(findTestObject('Page_MakeAppointment/input_Medicaid_program'))
 
 WebUI.click(findTestObject('Page_MakeAppointment/input_Visit_Date'))
 
-WebUI.click(findTestObject('Object Repository/Record/MakeAppointment_Record/td_28'))
+WebUI.setText(findTestObject('Page_MakeAppointment/input_Visit_Date'), '')
 
 WebUI.setText(findTestObject('Page_MakeAppointment/textarea_Comment'), 'lalal')
 

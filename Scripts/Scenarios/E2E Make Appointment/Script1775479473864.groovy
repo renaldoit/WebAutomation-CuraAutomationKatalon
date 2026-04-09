@@ -17,12 +17,16 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 
+'Sistem membuka browser'
 WebUI.callTestCase(findTestCase('Blocks/Reusable Test Case/Open Browser'), [:], FailureHandling.STOP_ON_FAILURE)
 
+'sistem login'
 WebUI.callTestCase(findTestCase('Blocks/Positive/Login/LG001_PositiveLogin'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.callTestCase(findTestCase('Blocks/Positive/Make Appointment/LG002_MakeAppointment'), [('Facility') : 'Seoul CURA Healthcare Center'
-        , ('Comment') : 'Test Aplikasi', ('Readmission') : false, ('Programs') : 'Medicaid'], FailureHandling.STOP_ON_FAILURE)
+'isi form'
+WebUI.callTestCase(findTestCase('Blocks/Positive/Make Appointment/LG002_MakeAppointment'), [('Facility') : Facility, ('Comment') : Comment
+        , ('Readmission') : Readmission, ('Programs') : Programs, ('VisitDate') : VisitDate], FailureHandling.STOP_ON_FAILURE)
 
+'menutup browser'
 WebUI.callTestCase(findTestCase('Blocks/Reusable Test Case/Close Browser'), [:], FailureHandling.STOP_ON_FAILURE)
 

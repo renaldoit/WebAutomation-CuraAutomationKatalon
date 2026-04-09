@@ -6,4 +6,30 @@
    <comment></comment>
    <recordOption>OTHER</recordOption>
    <testCaseGuid>b71a0395-0a36-49eb-979b-e980fec41b36</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>6ba6ab33-c5cb-4ca5-b0b7-1a3cf951129b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7b981ecd-44a2-4f94-be33-c1973560209d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'23/12/2000'</defaultValue>
+      <description></description>
+      <id>6ba6ab33-c5cb-4ca5-b0b7-1a3cf951129b</id>
+      <masked>false</masked>
+      <name>VisitDate</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>7b981ecd-44a2-4f94-be33-c1973560209d</id>
+      <masked>false</masked>
+      <name>Facility</name>
+   </variable>
 </TestCaseEntity>
